@@ -327,4 +327,4 @@ This package implements three different navigation approaches:
 
 ## License
 
-TODO: License declaration
+This project is licensed under [MIT License](LICENSE).
